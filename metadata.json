@@ -1,0 +1,5 @@
+{
+  "name": "ZenRoutine",
+  "description": "A mindful daily routine tracker powered by AI. Build habits, track progress, and get personalized routine suggestions from Gemini.",
+  "requestFramePermissions": []
+}
